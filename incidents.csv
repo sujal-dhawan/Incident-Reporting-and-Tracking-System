@@ -1,0 +1,5 @@
+id,title,description,severity,status,assignee,createdAt,updatedAt
+1,Server Down,Main production server not responding,CRITICAL,OPEN,John Doe,2025-08-13T17:15:47.2774217,2025-08-14T17:15:47.2774217
+2,UI Bug,Login button alignment issue,LOW,IN_PROGRESS,Jane Smith,2025-08-10T17:15:47.2774217,2025-08-12T17:15:47.2774217
+3,Data Loss,Lost customer data during sync,HIGH,RESOLVED,Bob Johnson,2025-08-11T17:15:47.2774217,2025-08-13T17:15:47.2774217
+4,Security Breach,Unauthorized access detected,CRITICAL,OPEN,Alice Brown,2025-08-14T17:15:47.2774217,2025-08-15T17:15:47.2774217
